@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>A Little Message 💌</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+        }
+
+        .message-card {
+            width: 80%;
+            max-width: 600px;
+
+            padding: 40px 30px;
+
+            text-align: center;
+
+            background: rgba(255,255,255,0.92);
+
+            border-radius: 30px;
+
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+            animation: show 1.2s ease;
+        }
+
+        h1 {
+            color: #e91e63;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .next {
+            margin-top: 20px;
+
+            padding: 14px 28px;
+
+            border: none;
+            border-radius: 30px;
+
+            background: #e91e63;
+            color: white;
+
+            font-size: 17px;
+
+            cursor: pointer;
+        }
+
+        @keyframes show {
+
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="message-card">
+
+        <h1>💌 A Little Message For You</h1>
+
+        <p>
+            Today is your special day, and I just wanted
+            to wish you lots of happiness and beautiful
+            moments. ✨
+        </p>
+
+        <p>
+            Keep smiling, keep being yourself,
+            and may this new year of your life
+            bring you many wonderful memories. 🌸
+        </p>
+
+        <p>
+            Once again, Happy Birthday! 🎂💖
+        </p>
+
+        <button class="next" onclick="location.href='page3.html'">
+            Next Surprise 🎁
+        </button>
+
+    </div>
+
+</body>
+
+</html>

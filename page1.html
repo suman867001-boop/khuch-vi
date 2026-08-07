@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>🎂 Happy Birthday! 🎉</h1>
+
+        <h2>My Special Friend Sonali </h2>
+
+        <p>
+            Wishing you a very Happy Birthday! 🥳
+        </p>
+
+        <p>
+            May your day be filled with happiness
+            and beautiful memories. ✨
+        </p>
+
+        <a href="page2.html">
+            <button>🎁 Open Your Surprise</button>
+        </a>
+
+    </div>
+
+
+    <!-- 🎵 Background Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="birthday.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- 🎵 Music ON/OFF Button -->
+    <button id="musicButton" onclick="toggleMusic()">
+        🎵 Music ON
+    </button>
+
+
+    <style>
+
+        #musicButton {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+
+            padding: 10px 16px;
+
+            border: none;
+            border-radius: 25px;
+
+            background: white;
+            color: black;
+
+            font-size: 10px;
+
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+
+            cursor: pointer;
+
+            z-index: 9999;
+        }
+
+    </style>
+
+
+    <script>
+
+        const music = document.getElementById("birthdayMusic");
+        const musicButton = document.getElementById("musicButton");
+
+        function toggleMusic() {
+
+            if (music.paused) {
+
+                music.play();
+
+                musicButton.innerHTML = "🔊 Music OFF";
+
+            } else {
+
+                music.pause();
+
+                musicButton.innerHTML = "🎵 Music ON";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
